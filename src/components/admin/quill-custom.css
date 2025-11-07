@@ -1,0 +1,151 @@
+/* React Quill Custom Styles */
+
+/* Ensure all content is left-aligned */
+.ql-editor {
+  text-align: left !important;
+  direction: ltr;
+}
+
+/* Override any center or right alignment */
+.ql-editor p,
+.ql-editor h1,
+.ql-editor h2,
+.ql-editor h3,
+.ql-editor h4,
+.ql-editor h5,
+.ql-editor h6,
+.ql-editor div,
+.ql-editor span,
+.ql-editor ul,
+.ql-editor ol,
+.ql-editor li,
+.ql-editor blockquote {
+  text-align: left !important;
+}
+
+/* Ensure lists are left-aligned */
+.ql-editor ul,
+.ql-editor ol {
+  padding-left: 1.5em;
+  margin-left: 0;
+}
+
+/* Remove any right-to-left direction */
+.ql-editor * {
+  direction: ltr;
+}
+
+/* Override Quill's alignment classes */
+.ql-editor .ql-align-center,
+.ql-editor .ql-align-right,
+.ql-editor .ql-align-justify {
+  text-align: left !important;
+}
+
+/* Ensure images are left-aligned by default */
+.ql-editor img {
+  display: block;
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Custom toolbar styling */
+.ql-toolbar {
+  border-top: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+}
+
+.ql-container {
+  border-bottom: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+  font-family: inherit;
+}
+
+/* Focus state */
+.ql-container.ql-snow {
+  border: 1px solid #ccc;
+}
+
+.ql-editor.ql-blank::before {
+  color: #999;
+  font-style: italic;
+  left: 15px;
+  pointer-events: none;
+  position: absolute;
+  right: 15px;
+}
+
+/* Ensure proper spacing */
+.ql-editor {
+  padding: 12px 15px;
+  min-height: 200px;
+  line-height: 1.6;
+}
+
+/* Styles for displaying content outside of the editor */
+.blog-content,
+.newsletter-content,
+.content-display {
+  text-align: left !important;
+  direction: ltr;
+}
+
+.blog-content *,
+.newsletter-content *,
+.content-display * {
+  text-align: left !important;
+  direction: ltr;
+}
+
+/* Override any alignment classes in displayed content */
+.blog-content .ql-align-center,
+.blog-content .ql-align-right,
+.blog-content .ql-align-justify,
+.newsletter-content .ql-align-center,
+.newsletter-content .ql-align-right,
+.newsletter-content .ql-align-justify,
+.content-display .ql-align-center,
+.content-display .ql-align-right,
+.content-display .ql-align-justify {
+  text-align: left !important;
+}
+
+/* Ensure paragraphs and headings in content display are left-aligned */
+.blog-content p,
+.blog-content h1,
+.blog-content h2,
+.blog-content h3,
+.blog-content h4,
+.blog-content h5,
+.blog-content h6,
+.newsletter-content p,
+.newsletter-content h1,
+.newsletter-content h2,
+.newsletter-content h3,
+.newsletter-content h4,
+.newsletter-content h5,
+.newsletter-content h6,
+.content-display p,
+.content-display h1,
+.content-display h2,
+.content-display h3,
+.content-display h4,
+.content-display h5,
+.content-display h6 {
+  text-align: left !important;
+  margin-left: 0;
+}
+
+/* Ensure lists in content display are properly aligned */
+.blog-content ul,
+.blog-content ol,
+.newsletter-content ul,
+.newsletter-content ol,
+.content-display ul,
+.content-display ol {
+  text-align: left !important;
+  padding-left: 1.5em;
+  margin-left: 0;
+}
